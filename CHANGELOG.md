@@ -11,6 +11,7 @@
 - 运行时容错：`docdev build` 仍在错误诊断时不写产物；`serve`/产物内服务器为展示最新状态允许带诊断更新，未解析引用显示为未解析文本，无效 `reading_entry` 记 `CFG001` 警告并回退为项目索引。
 - 模块：新增 `ir/codec.py`、`adapters/product.py`、`adapters/incremental.py`、`adapters/serve.py`；CLI 新增 `serve` 子命令。
 - 设计文档新增 [docs/artifacts.md](docs/artifacts.md)，并更新 README、架构和语法中的产物分层、运行时与只读边界。
+- 项目采用 MIT License：新增 `LICENSE` 文件，在 `pyproject.toml` 声明许可与仓库 URL，并在 README 提供许可链接。
 
 ## 0.3.0
 

@@ -158,6 +158,7 @@ reading_entry = "README.md"     # 可选；在项目索引中提供“开始阅�
 
 ```text
 doc-compiler/
+  LICENSE
   pyproject.toml
   docdev.toml
   CHANGELOG.md
@@ -188,3 +189,7 @@ doc-compiler/
 - [x] M4 全目录文本与资源（0.3.0）
 - [x] 0.4.0 产物体系与运行时：中间产物保留、可执行服务器、刷新增量同步与 clean 回退
 - [ ] 后续：解释器与查询、更多格式、增量链接/页面渲染优化、DocIR 结构补全
+
+## License
+
+[MIT](LICENSE)

@@ -9,9 +9,13 @@ description = "DocDev：把目录内纯文本与资源编译为结构化的离�
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["PyYAML>=6.0"]
+license = "MIT"
 
 [project.scripts]
 docdev = "docdev.adapters.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Keye3Tuido/docdev"
 
 [tool.setuptools.packages.find]
 where = ["src"]
