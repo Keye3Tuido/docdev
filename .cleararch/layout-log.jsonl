@@ -1,0 +1,4 @@
+{"at":"2026-12-30T17:28:32","changes":["src-docdev: unclassified -> main","src-docdev-ir: unclassified -> entities","src-docdev-normalize: unclassified -> usecases","src-docdev-semantics: unclassified -> usecases","src-docdev-frontends: unclassified -> adapters","tests += tests/**","layout confirmed: layer rules now block"]}
+{"at":"2026-12-30T17:33:56","changes":["src-docdev-linker: unclassified -> usecases","layout confirmed: layer rules now block"]}
+{"at":"2026-12-30T17:38:21","changes":["src-docdev-backends: unclassified -> adapters","layout confirmed: layer rules now block"]}
+{"at":"2026-12-30T17:52:40","changes":["src-docdev-adapters: unclassified -> adapters","layout confirmed: layer rules now block"]}
